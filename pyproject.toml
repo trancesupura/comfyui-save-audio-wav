@@ -1,0 +1,17 @@
+[project]
+name = "comfyui-save-audio-wav"
+description = "Lightweight Save Audio (WAV) custom node supporting 16-bit PCM, 24-bit PCM, and 32-bit float without external audio library dependencies."
+version = "1.0.0"
+license = { text = "MIT" }
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/trancesupura/comfyui-save-audio-wav"
+# Used by Comfy Registry https://registry.comfy.org
+Documentation = "https://github.com/trancesupura/comfyui-save-audio-wav#readme"
+"Bug Tracker" = "https://github.com/trancesupura/comfyui-save-audio-wav/issues"
+
+[tool.comfy]
+PublisherId = "trance-supura"
+DisplayName = "Save Audio (WAV)"
+includes = []
