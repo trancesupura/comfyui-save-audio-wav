@@ -13,5 +13,5 @@ Documentation = "https://github.com/trancesupura/comfyui-save-audio-wav#readme"
 
 [tool.comfy]
 PublisherId = "trance-supura"
-DisplayName = "Save Audio (WAV)"
+DisplayName = "ComfyUI Save Audio (WAV)"
 includes = []
